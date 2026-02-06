@@ -1,0 +1,7 @@
+{
+  "name": "SolarDoc - Advanced Solar Inspection & Analytics",
+  "description": "A professional-grade solar panel analysis platform powered by Gemini AI. Featuring real-time defect detection, performance tracking, and automated reporting for solar energy installations.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
